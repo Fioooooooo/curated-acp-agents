@@ -123,7 +123,7 @@
     {
       "id": "cursor",
       "name": "Cursor CLI",
-      "version": "2026.12.2-5c6ebdc",
+      "version": "2026.12.2-8b70b6c",
       "description": "Cursor's coding agent CLI with a native ACP server",
       "website": "https://cursor.com/cli",
       "authors": [
@@ -133,42 +133,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.2-5c6ebdc/darwin/arm64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.2-8b70b6c/darwin/arm64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.2-5c6ebdc/darwin/x64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.2-8b70b6c/darwin/x64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.2-5c6ebdc/linux/arm64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.2-8b70b6c/linux/arm64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.2-5c6ebdc/linux/x64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.2-8b70b6c/linux/x64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.2-5c6ebdc/windows/arm64/agent-cli-package.zip",
+            "archive": "https://downloads.cursor.com/lab/2026.12.2-8b70b6c/windows/arm64/agent-cli-package.zip",
             "cmd": "./dist-package\\cursor-agent.cmd",
             "args": [
               "acp"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.2-5c6ebdc/windows/x64/agent-cli-package.zip",
+            "archive": "https://downloads.cursor.com/lab/2026.12.2-8b70b6c/windows/x64/agent-cli-package.zip",
             "cmd": "./dist-package\\cursor-agent.cmd",
             "args": [
               "acp"
@@ -278,7 +278,7 @@
     {
       "id": "kimi-code",
       "name": "Kimi Code CLI",
-      "version": "2.8.1",
+      "version": "2.9.0",
       "description": "Moonshot AI's terminal coding agent, successor to Kimi CLI",
       "repository": "https://github.com/MoonshotAI/kimi-code",
       "authors": [
@@ -287,7 +287,7 @@
       "license": "MIT",
       "distribution": {
         "npx": {
-          "package": "@moonshot-ai/kimi-code@2.8.1",
+          "package": "@moonshot-ai/kimi-code@2.9.0",
           "args": [
             "acp"
           ]
@@ -298,7 +298,7 @@
     {
       "id": "mistral-vibe",
       "name": "Mistral Vibe",
-      "version": "3.2.0",
+      "version": "3.2.1",
       "description": "Mistral's open-source coding assistant",
       "repository": "https://github.com/mistralai/mistral-vibe",
       "authors": [
@@ -308,29 +308,24 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.0/vibe-acp-darwin-aarch64-3.2.0.zip",
-            "cmd": "./vibe-acp",
-            "sha256": "8a46d382f2cbff29ecd4f7d986d72b77391390a3cf85511d4ad6633b69fabe2b"
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-darwin-aarch64-3.2.1.zip",
+            "cmd": "./vibe-acp"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.0/vibe-acp-darwin-x86_64-3.2.0.zip",
-            "cmd": "./vibe-acp",
-            "sha256": "5a5df736c7f3520ad4c7d507d3af31cb7eb06f54a94f06754e4692d09881a313"
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-darwin-x86_64-3.2.1.zip",
+            "cmd": "./vibe-acp"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.0/vibe-acp-linux-aarch64-3.2.0.zip",
-            "cmd": "./vibe-acp",
-            "sha256": "0eff74651c984ad59f20e5e2b3fbf43ad6f51e29185249eb129265063f0e36f2"
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-linux-aarch64-3.2.1.zip",
+            "cmd": "./vibe-acp"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.0/vibe-acp-linux-x86_64-3.2.0.zip",
-            "cmd": "./vibe-acp",
-            "sha256": "51069deeeba2a385e7a1bea6bbd33b5caee4b42ac27f5e3be777314593be7f50"
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-linux-x86_64-3.2.1.zip",
+            "cmd": "./vibe-acp"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.0/vibe-acp-windows-x86_64-3.2.0.zip",
-            "cmd": "./vibe-acp.exe",
-            "sha256": "3debbd8bb287560f60cadef656aeab93d2b8bbfe60e1cf2f7a1569aaa04f0f00"
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-windows-x86_64-3.2.1.zip",
+            "cmd": "./vibe-acp.exe"
           }
         }
       },
@@ -395,7 +390,7 @@
     {
       "id": "qoder",
       "name": "Qoder CLI",
-      "version": "1.1.104",
+      "version": "1.1.105",
       "description": "AI coding assistant with agentic capabilities",
       "authors": [
         "Qoder AI"
@@ -403,7 +398,7 @@
       "license": "Proprietary",
       "distribution": {
         "npx": {
-          "package": "@qoder-ai/qodercli@1.1.104",
+          "package": "@qoder-ai/qodercli@1.1.105",
           "args": [
             "--acp"
           ]
@@ -414,7 +409,7 @@
     {
       "id": "qwen-code",
       "name": "Qwen Code",
-      "version": "0.29.2",
+      "version": "0.29.3",
       "description": "Alibaba's Qwen coding assistant",
       "repository": "https://github.com/QwenLM/qwen-code",
       "authors": [
@@ -423,7 +418,7 @@
       "license": "Apache-2.0",
       "distribution": {
         "npx": {
-          "package": "@qwen-code/qwen-code@0.29.2",
+          "package": "@qwen-code/qwen-code@0.29.3",
           "args": [
             "--acp",
             "--experimental-skills"
