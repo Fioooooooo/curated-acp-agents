@@ -1,7 +1,7 @@
 {
   "id": "goose",
   "name": "goose",
-  "version": "1.61.1",
+  "version": "1.62.0",
   "description": "A local, extensible, open source AI agent that automates engineering tasks",
   "repository": "https://github.com/aaif-goose/goose",
   "authors": [
@@ -11,44 +11,39 @@
   "distribution": {
     "binary": {
       "darwin-aarch64": {
-        "archive": "https://github.com/aaif-goose/goose/releases/download/v1.61.1/goose-aarch64-apple-darwin.tar.bz2",
+        "archive": "https://github.com/aaif-goose/goose/releases/download/v1.62.0/goose-aarch64-apple-darwin.tar.bz2",
         "cmd": "./goose",
         "args": [
           "acp"
-        ],
-        "sha256": "1da551c55be746369e4af58bc6eb5e9dd67fb5ce682cb8683246e0c7dda1d0dc"
+        ]
       },
       "darwin-x86_64": {
-        "archive": "https://github.com/aaif-goose/goose/releases/download/v1.61.1/goose-x86_64-apple-darwin.tar.bz2",
+        "archive": "https://github.com/aaif-goose/goose/releases/download/v1.62.0/goose-x86_64-apple-darwin.tar.bz2",
         "cmd": "./goose",
         "args": [
           "acp"
-        ],
-        "sha256": "3887fe49b549d517cd3518ab55ae2a5257ba11a3d4664fa1c3adf49197b2f585"
+        ]
       },
       "linux-aarch64": {
-        "archive": "https://github.com/aaif-goose/goose/releases/download/v1.61.1/goose-aarch64-unknown-linux-gnu.tar.bz2",
+        "archive": "https://github.com/aaif-goose/goose/releases/download/v1.62.0/goose-aarch64-unknown-linux-gnu.tar.bz2",
         "cmd": "./goose",
         "args": [
           "acp"
-        ],
-        "sha256": "57a5480c7d71c49fb1e1153bb24f08511c2b58cb467babd7659b7020967a4067"
+        ]
       },
       "linux-x86_64": {
-        "archive": "https://github.com/aaif-goose/goose/releases/download/v1.61.1/goose-x86_64-unknown-linux-gnu.tar.bz2",
+        "archive": "https://github.com/aaif-goose/goose/releases/download/v1.62.0/goose-x86_64-unknown-linux-gnu.tar.bz2",
         "cmd": "./goose",
         "args": [
           "acp"
-        ],
-        "sha256": "34cd9a484a15564d3f462843359d24e4964ae328be3625024003d29f318e586c"
+        ]
       },
       "windows-x86_64": {
-        "archive": "https://github.com/aaif-goose/goose/releases/download/v1.61.1/goose-x86_64-pc-windows-msvc.zip",
+        "archive": "https://github.com/aaif-goose/goose/releases/download/v1.62.0/goose-x86_64-pc-windows-msvc.zip",
         "cmd": "goose.exe",
         "args": [
           "acp"
-        ],
-        "sha256": "960d884257d107fafb5dd46170ade1dc07cfd9d0e5562949e9b1d8a31cf14055"
+        ]
       }
     }
   }
