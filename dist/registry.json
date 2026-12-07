@@ -85,7 +85,7 @@
     {
       "id": "codebuddy-code",
       "name": "CodeBuddy Code",
-      "version": "2.189.0",
+      "version": "2.190.0",
       "description": "Tencent Cloud's official intelligent coding tool",
       "website": "https://www.codebuddy.cn/cli/",
       "authors": [
@@ -94,7 +94,7 @@
       "license": "Proprietary",
       "distribution": {
         "npx": {
-          "package": "@tencent-ai/codebuddy-code@2.189.0",
+          "package": "@tencent-ai/codebuddy-code@2.190.0",
           "args": [
             "--acp"
           ]
@@ -181,7 +181,7 @@
     {
       "id": "gemini",
       "name": "Gemini CLI",
-      "version": "0.72.0",
+      "version": "0.72.1",
       "description": "Google's official CLI for Gemini",
       "repository": "https://github.com/google-gemini/gemini-cli",
       "authors": [
@@ -190,7 +190,7 @@
       "license": "Apache-2.0",
       "distribution": {
         "npx": {
-          "package": "@google/gemini-cli@0.72.0",
+          "package": "@google/gemini-cli@0.72.1",
           "args": [
             "--acp"
           ]
@@ -273,7 +273,7 @@
     {
       "id": "kimi-code",
       "name": "Kimi Code CLI",
-      "version": "2.9.0",
+      "version": "2.9.1",
       "description": "Moonshot AI's terminal coding agent, successor to Kimi CLI",
       "repository": "https://github.com/MoonshotAI/kimi-code",
       "authors": [
@@ -282,7 +282,7 @@
       "license": "MIT",
       "distribution": {
         "npx": {
-          "package": "@moonshot-ai/kimi-code@2.9.0",
+          "package": "@moonshot-ai/kimi-code@2.9.1",
           "args": [
             "acp"
           ]
@@ -385,7 +385,7 @@
     {
       "id": "qoder",
       "name": "Qoder CLI",
-      "version": "1.1.106",
+      "version": "1.1.107",
       "description": "AI coding assistant with agentic capabilities",
       "authors": [
         "Qoder AI"
@@ -393,7 +393,7 @@
       "license": "Proprietary",
       "distribution": {
         "npx": {
-          "package": "@qoder-ai/qodercli@1.1.106",
+          "package": "@qoder-ai/qodercli@1.1.107",
           "args": [
             "--acp"
           ]
