@@ -4,7 +4,7 @@
     {
       "id": "claude-acp",
       "name": "Claude Agent",
-      "version": "0.115.0",
+      "version": "0.115.1",
       "description": "ACP adapter for Anthropic's Claude",
       "repository": "https://github.com/agentclientprotocol/claude-agent-acp",
       "authors": [
@@ -13,7 +13,7 @@
       "license": "proprietary",
       "distribution": {
         "npx": {
-          "package": "@agentclientprotocol/claude-agent-acp@0.115.0"
+          "package": "@agentclientprotocol/claude-agent-acp@0.115.1"
         }
       },
       "icon": "https://curated-acp-agents.onrender.com/icons/claude-acp.svg"
@@ -201,7 +201,7 @@
     {
       "id": "github-copilot-cli",
       "name": "GitHub Copilot",
-      "version": "1.0.121",
+      "version": "1.0.122",
       "description": "GitHub's AI pair programmer",
       "repository": "https://github.com/github/copilot-cli",
       "website": "https://github.com/features/copilot/cli/",
@@ -211,7 +211,7 @@
       "license": "proprietary",
       "distribution": {
         "npx": {
-          "package": "@github/copilot@1.0.121",
+          "package": "@github/copilot@1.0.122",
           "args": [
             "--acp"
           ]
@@ -404,7 +404,7 @@
     {
       "id": "qwen-code",
       "name": "Qwen Code",
-      "version": "0.29.5",
+      "version": "0.29.6",
       "description": "Alibaba's Qwen coding assistant",
       "repository": "https://github.com/QwenLM/qwen-code",
       "authors": [
@@ -413,7 +413,7 @@
       "license": "Apache-2.0",
       "distribution": {
         "npx": {
-          "package": "@qwen-code/qwen-code@0.29.5",
+          "package": "@qwen-code/qwen-code@0.29.6",
           "args": [
             "--acp",
             "--experimental-skills"
