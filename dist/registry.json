@@ -4,7 +4,7 @@
     {
       "id": "claude-acp",
       "name": "Claude Agent",
-      "version": "0.115.1",
+      "version": "0.116.0",
       "description": "ACP adapter for Anthropic's Claude",
       "repository": "https://github.com/agentclientprotocol/claude-agent-acp",
       "authors": [
@@ -13,7 +13,7 @@
       "license": "proprietary",
       "distribution": {
         "npx": {
-          "package": "@agentclientprotocol/claude-agent-acp@0.115.1"
+          "package": "@agentclientprotocol/claude-agent-acp@0.116.0"
         }
       },
       "icon": "https://curated-acp-agents.onrender.com/icons/claude-acp.svg"
@@ -201,7 +201,7 @@
     {
       "id": "github-copilot-cli",
       "name": "GitHub Copilot",
-      "version": "1.0.123",
+      "version": "1.0.124",
       "description": "GitHub's AI pair programmer",
       "repository": "https://github.com/github/copilot-cli",
       "website": "https://github.com/features/copilot/cli/",
@@ -211,7 +211,7 @@
       "license": "proprietary",
       "distribution": {
         "npx": {
-          "package": "@github/copilot@1.0.123",
+          "package": "@github/copilot@1.0.124",
           "args": [
             "--acp"
           ]
@@ -293,7 +293,7 @@
     {
       "id": "mistral-vibe",
       "name": "Mistral Vibe",
-      "version": "3.2.1",
+      "version": "3.2.2",
       "description": "Mistral's open-source coding assistant",
       "repository": "https://github.com/mistralai/mistral-vibe",
       "authors": [
@@ -303,24 +303,28 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-darwin-aarch64-3.2.1.zip",
-            "cmd": "./vibe-acp"
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.2/vibe-acp-darwin-aarch64-3.2.2.zip",
+            "cmd": "./vibe-acp",
+            "sha256": "0a7ca24c9bbe2f40416349847cfe40848c052a15f1ab08dea7ea544bc3049503"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-darwin-x86_64-3.2.1.zip",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.2/vibe-acp-darwin-x86_64-3.2.2.zip",
             "cmd": "./vibe-acp"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-linux-aarch64-3.2.1.zip",
-            "cmd": "./vibe-acp"
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.2/vibe-acp-linux-aarch64-3.2.2.zip",
+            "cmd": "./vibe-acp",
+            "sha256": "9af65536d47c215db0515642cef24705c952b8a77e19b2663d8795644aee89cf"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-linux-x86_64-3.2.1.zip",
-            "cmd": "./vibe-acp"
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.2/vibe-acp-linux-x86_64-3.2.2.zip",
+            "cmd": "./vibe-acp",
+            "sha256": "eecd9e6c74804c9a8c003d81576576dc2a141ed3c665037ce6b7cffdd7a41e7b"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.1/vibe-acp-windows-x86_64-3.2.1.zip",
-            "cmd": "./vibe-acp.exe"
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.2/vibe-acp-windows-x86_64-3.2.2.zip",
+            "cmd": "./vibe-acp.exe",
+            "sha256": "ea96fcfb0014e0f908ddc102065016e9dcdbf0f98981641ee8a253819badf34e"
           }
         }
       },
@@ -329,7 +333,7 @@
     {
       "id": "opencode",
       "name": "OpenCode",
-      "version": "2.4.6",
+      "version": "2.5.0",
       "description": "The open source coding agent",
       "repository": "https://github.com/anomalyco/opencode",
       "authors": [
@@ -339,44 +343,44 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.4.6/opencode-darwin-arm64.zip",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.5.0/opencode-darwin-arm64.zip",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "95a6c89aa5e6a73ba96ce74ac991c2a9069e15dee55b06abc3ef0b8c8bcc952e"
+            "sha256": "992307bd3be830513e7b4825865e2b73b26f246231aec5fe13f21f09297744e8"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.4.6/opencode-darwin-x64.zip",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.5.0/opencode-darwin-x64.zip",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "ecf2329ac511fa2f70931035a0e978c599d0c5691bcc6151275af1899c727129"
+            "sha256": "521fc6ab35719bae8a7e2713f7ad990db857b1798b324dce88e49923890cbaf6"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.4.6/opencode-linux-arm64.tar.gz",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.5.0/opencode-linux-arm64.tar.gz",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "80cc40d5e38bdd55b70582cb640b94a2f66d336868d3683d1265304119df65b1"
+            "sha256": "23ca0076a63c187405eb16a659cb4de319200b16d022915baa84fda5f759836c"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.4.6/opencode-linux-x64.tar.gz",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.5.0/opencode-linux-x64.tar.gz",
             "cmd": "./opencode",
             "args": [
               "acp"
             ],
-            "sha256": "fea03236fe825c9fcdebe879dc227d88031580656769fb38742ccdd7cce90fa9"
+            "sha256": "2f98ccdfaeb230b02cefc2088cf550bd35bc4e25118d1e4def4da953acd3e128"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.4.6/opencode-windows-x64.zip",
+            "archive": "https://github.com/anomalyco/opencode/releases/download/v2.5.0/opencode-windows-x64.zip",
             "cmd": "opencode.exe",
             "args": [
               "acp"
             ],
-            "sha256": "a7419f73dc9c4ec0f12ab13573d13d425346a9ea04dcb6abadda99d9eaf2bfad"
+            "sha256": "fd11c8b03af5d443ffea1173b4e991e91aedafcc34005d2580cc51fbe1a35ed6"
           }
         }
       },
@@ -385,7 +389,7 @@
     {
       "id": "qoder",
       "name": "Qoder CLI",
-      "version": "1.1.108",
+      "version": "1.1.109",
       "description": "AI coding assistant with agentic capabilities",
       "authors": [
         "Qoder AI"
@@ -393,7 +397,7 @@
       "license": "Proprietary",
       "distribution": {
         "npx": {
-          "package": "@qoder-ai/qodercli@1.1.108",
+          "package": "@qoder-ai/qodercli@1.1.109",
           "args": [
             "--acp"
           ]
