@@ -4,7 +4,7 @@
     {
       "id": "claude-acp",
       "name": "Claude Agent",
-      "version": "0.117.0",
+      "version": "0.117.1",
       "description": "ACP adapter for Anthropic's Claude",
       "repository": "https://github.com/agentclientprotocol/claude-agent-acp",
       "authors": [
@@ -13,7 +13,7 @@
       "license": "proprietary",
       "distribution": {
         "npx": {
-          "package": "@agentclientprotocol/claude-agent-acp@0.117.0"
+          "package": "@agentclientprotocol/claude-agent-acp@0.117.1"
         }
       },
       "icon": "https://curated-acp-agents.onrender.com/icons/claude-acp.svg"
@@ -105,7 +105,7 @@
     {
       "id": "codex-acp",
       "name": "Codex CLI",
-      "version": "2.13.0",
+      "version": "2.14.0",
       "description": "ACP adapter for OpenAI's coding assistant",
       "repository": "https://github.com/agentclientprotocol/codex-acp",
       "authors": [
@@ -115,7 +115,7 @@
       "license": "Apache-2.0",
       "distribution": {
         "npx": {
-          "package": "@agentclientprotocol/codex-acp@2.13.0"
+          "package": "@agentclientprotocol/codex-acp@2.14.0"
         }
       },
       "icon": "https://curated-acp-agents.onrender.com/icons/codex-acp.svg"
@@ -123,7 +123,7 @@
     {
       "id": "cursor",
       "name": "Cursor CLI",
-      "version": "2026.12.10-878bda3",
+      "version": "2026.12.10-bbb5732",
       "description": "Cursor's coding agent CLI with a native ACP server",
       "website": "https://cursor.com/cli",
       "authors": [
@@ -133,42 +133,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.10-878bda3/darwin/arm64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/darwin/arm64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.10-878bda3/darwin/x64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/darwin/x64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.10-878bda3/linux/arm64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/linux/arm64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.10-878bda3/linux/x64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/linux/x64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.10-878bda3/windows/arm64/agent-cli-package.zip",
+            "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/windows/arm64/agent-cli-package.zip",
             "cmd": "./dist-package\\cursor-agent.cmd",
             "args": [
               "acp"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.10-878bda3/windows/x64/agent-cli-package.zip",
+            "archive": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/windows/x64/agent-cli-package.zip",
             "cmd": "./dist-package\\cursor-agent.cmd",
             "args": [
               "acp"
@@ -201,7 +201,7 @@
     {
       "id": "github-copilot-cli",
       "name": "GitHub Copilot",
-      "version": "1.0.124",
+      "version": "1.0.125",
       "description": "GitHub's AI pair programmer",
       "repository": "https://github.com/github/copilot-cli",
       "website": "https://github.com/features/copilot/cli/",
@@ -211,7 +211,7 @@
       "license": "proprietary",
       "distribution": {
         "npx": {
-          "package": "@github/copilot@1.0.124",
+          "package": "@github/copilot@1.0.125",
           "args": [
             "--acp"
           ]
@@ -298,7 +298,7 @@
     {
       "id": "mistral-vibe",
       "name": "Mistral Vibe",
-      "version": "3.2.2",
+      "version": "3.2.3",
       "description": "Mistral's open-source coding assistant",
       "repository": "https://github.com/mistralai/mistral-vibe",
       "authors": [
@@ -308,28 +308,24 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.2/vibe-acp-darwin-aarch64-3.2.2.zip",
-            "cmd": "./vibe-acp",
-            "sha256": "0a7ca24c9bbe2f40416349847cfe40848c052a15f1ab08dea7ea544bc3049503"
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.3/vibe-acp-darwin-aarch64-3.2.3.zip",
+            "cmd": "./vibe-acp"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.2/vibe-acp-darwin-x86_64-3.2.2.zip",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.3/vibe-acp-darwin-x86_64-3.2.3.zip",
             "cmd": "./vibe-acp"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.2/vibe-acp-linux-aarch64-3.2.2.zip",
-            "cmd": "./vibe-acp",
-            "sha256": "9af65536d47c215db0515642cef24705c952b8a77e19b2663d8795644aee89cf"
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.3/vibe-acp-linux-aarch64-3.2.3.zip",
+            "cmd": "./vibe-acp"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.2/vibe-acp-linux-x86_64-3.2.2.zip",
-            "cmd": "./vibe-acp",
-            "sha256": "eecd9e6c74804c9a8c003d81576576dc2a141ed3c665037ce6b7cffdd7a41e7b"
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.3/vibe-acp-linux-x86_64-3.2.3.zip",
+            "cmd": "./vibe-acp"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.2/vibe-acp-windows-x86_64-3.2.2.zip",
-            "cmd": "./vibe-acp.exe",
-            "sha256": "ea96fcfb0014e0f908ddc102065016e9dcdbf0f98981641ee8a253819badf34e"
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.3/vibe-acp-windows-x86_64-3.2.3.zip",
+            "cmd": "./vibe-acp.exe"
           }
         }
       },
@@ -394,7 +390,7 @@
     {
       "id": "qoder",
       "name": "Qoder CLI",
-      "version": "1.1.110",
+      "version": "1.1.111",
       "description": "AI coding assistant with agentic capabilities",
       "authors": [
         "Qoder AI"
@@ -402,7 +398,7 @@
       "license": "Proprietary",
       "distribution": {
         "npx": {
-          "package": "@qoder-ai/qodercli@1.1.110",
+          "package": "@qoder-ai/qodercli@1.1.111",
           "args": [
             "--acp"
           ]
