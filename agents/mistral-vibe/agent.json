@@ -1,7 +1,7 @@
 {
   "id": "mistral-vibe",
   "name": "Mistral Vibe",
-  "version": "3.2.7",
+  "version": "3.2.8",
   "description": "Mistral's open-source coding assistant",
   "repository": "https://github.com/mistralai/mistral-vibe",
   "authors": [
@@ -11,29 +11,29 @@
   "distribution": {
     "binary": {
       "darwin-aarch64": {
-        "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-darwin-aarch64-3.2.7.zip",
+        "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-darwin-aarch64-3.2.8.zip",
         "cmd": "./vibe-acp",
-        "sha256": "df1e923cc20f446eea75b6bb481f5e4f3766702c499d6de3ea15ccee64926e77"
+        "sha256": "4d6b6ab8173ef5c51ffb3bf0cef5cec75580c4da78f58463ada22d571be2202c"
       },
       "darwin-x86_64": {
-        "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-darwin-x86_64-3.2.7.zip",
+        "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-darwin-x86_64-3.2.8.zip",
         "cmd": "./vibe-acp",
-        "sha256": "4955837b5405f453a25c57e430415d4c1ca05c15ba554e9c1ec5e779c093412c"
+        "sha256": "4b0e792ab2405211c5d8011aceb27f772578fccaff24a41f5769a6163ed387bc"
       },
       "linux-aarch64": {
-        "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-linux-aarch64-3.2.7.zip",
+        "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-linux-aarch64-3.2.8.zip",
         "cmd": "./vibe-acp",
-        "sha256": "41eed271089e1a064b68c745653124238147e3d45d0c21a43649b98362844cfb"
+        "sha256": "fb17a6fca96b724c6f6bdddef1bad86367c2cda6cc5895fafad5d48921eccceb"
       },
       "linux-x86_64": {
-        "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-linux-x86_64-3.2.7.zip",
+        "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-linux-x86_64-3.2.8.zip",
         "cmd": "./vibe-acp",
-        "sha256": "18c10b7004c2b9392cbf865ff861de6eef2c410b0d1605f04d7f6faa4aabbb29"
+        "sha256": "2f6032e9db18304bf7c380f1b4bad292d5fcf69aaa2a8ffbe39102db61c9a556"
       },
       "windows-x86_64": {
-        "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.7/vibe-acp-windows-x86_64-3.2.7.zip",
+        "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-windows-x86_64-3.2.8.zip",
         "cmd": "./vibe-acp.exe",
-        "sha256": "fbb5020ae0ea96ff409fbd1997efc4263e125c608215525e27ae5a44a6ea9440"
+        "sha256": "588ea1a30918ee40178a4096012bafc3b66fc77e1b9e70f194611d6d8e0e8c2b"
       }
     }
   }
