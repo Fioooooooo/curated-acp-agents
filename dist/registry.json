@@ -123,7 +123,7 @@
     {
       "id": "cursor",
       "name": "Cursor CLI",
-      "version": "2026.12.15-99da7c2",
+      "version": "2026.12.23-045d656",
       "description": "Cursor's coding agent CLI with a native ACP server",
       "website": "https://cursor.com/cli",
       "authors": [
@@ -133,42 +133,42 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.15-99da7c2/darwin/arm64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.23-045d656/darwin/arm64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.15-99da7c2/darwin/x64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.23-045d656/darwin/x64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "linux-aarch64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.15-99da7c2/linux/arm64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.23-045d656/linux/arm64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "linux-x86_64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.15-99da7c2/linux/x64/agent-cli-package.tar.gz",
+            "archive": "https://downloads.cursor.com/lab/2026.12.23-045d656/linux/x64/agent-cli-package.tar.gz",
             "cmd": "./dist-package/cursor-agent",
             "args": [
               "acp"
             ]
           },
           "windows-aarch64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.15-99da7c2/windows/arm64/agent-cli-package.zip",
+            "archive": "https://downloads.cursor.com/lab/2026.12.23-045d656/windows/arm64/agent-cli-package.zip",
             "cmd": "./dist-package\\cursor-agent.cmd",
             "args": [
               "acp"
             ]
           },
           "windows-x86_64": {
-            "archive": "https://downloads.cursor.com/lab/2026.12.15-99da7c2/windows/x64/agent-cli-package.zip",
+            "archive": "https://downloads.cursor.com/lab/2026.12.23-045d656/windows/x64/agent-cli-package.zip",
             "cmd": "./dist-package\\cursor-agent.cmd",
             "args": [
               "acp"
@@ -298,7 +298,7 @@
     {
       "id": "mistral-vibe",
       "name": "Mistral Vibe",
-      "version": "3.2.8",
+      "version": "3.2.9",
       "description": "Mistral's open-source coding assistant",
       "repository": "https://github.com/mistralai/mistral-vibe",
       "authors": [
@@ -308,29 +308,29 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-darwin-aarch64-3.2.8.zip",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.9/vibe-acp-darwin-aarch64-3.2.9.zip",
             "cmd": "./vibe-acp",
-            "sha256": "4d6b6ab8173ef5c51ffb3bf0cef5cec75580c4da78f58463ada22d571be2202c"
+            "sha256": "ac05e230fc6dc38d28ce001f5dfc6e17c561afb160efc49fa1c28f3141b3ba70"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-darwin-x86_64-3.2.8.zip",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.9/vibe-acp-darwin-x86_64-3.2.9.zip",
             "cmd": "./vibe-acp",
-            "sha256": "4b0e792ab2405211c5d8011aceb27f772578fccaff24a41f5769a6163ed387bc"
+            "sha256": "cc2eff41feae36c7091e8e1439712ef4c747070593a81c4a410d96964a872a87"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-linux-aarch64-3.2.8.zip",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.9/vibe-acp-linux-aarch64-3.2.9.zip",
             "cmd": "./vibe-acp",
-            "sha256": "fb17a6fca96b724c6f6bdddef1bad86367c2cda6cc5895fafad5d48921eccceb"
+            "sha256": "c64234832170db2138de73da2f9feb3cf2411aca56c9d40c60ffebd2c9eeba9a"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-linux-x86_64-3.2.8.zip",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.9/vibe-acp-linux-x86_64-3.2.9.zip",
             "cmd": "./vibe-acp",
-            "sha256": "2f6032e9db18304bf7c380f1b4bad292d5fcf69aaa2a8ffbe39102db61c9a556"
+            "sha256": "91774bfdb1f8728ebca2687bab29f5f97c4597bfb7bee748530fb9a0a7d1c986"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.8/vibe-acp-windows-x86_64-3.2.8.zip",
+            "archive": "https://github.com/mistralai/mistral-vibe/releases/download/v3.2.9/vibe-acp-windows-x86_64-3.2.9.zip",
             "cmd": "./vibe-acp.exe",
-            "sha256": "588ea1a30918ee40178a4096012bafc3b66fc77e1b9e70f194611d6d8e0e8c2b"
+            "sha256": "8ff71c1d1ba7a7eb688c1af46d179a942d75c54c30400b2e55933de0f28058d3"
           }
         }
       },
